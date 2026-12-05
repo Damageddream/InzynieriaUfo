@@ -1,0 +1,13 @@
+# system
+.DS_Store
+Thumbs.db
+
+# pliki blokad otwartych dokumentów (Office / LibreOffice)
+~$*
+.~lock.*#
+
+# kopie zapasowe MySQL Workbench
+*.mwb.bak
+
+# gotowe paczki do oddania — budowane lokalnie, nie trzymamy w repo
+*.zip
