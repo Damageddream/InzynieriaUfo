@@ -65,10 +65,9 @@ Zasady nazewnictwa: małe litery, bez polskich znaków w nazwach SQL, słowa roz
 
 ---
 
-## 6. Założenia robocze specyfikacji [P] — właściciel: Osoba 2 (Jakub)
+## 6. Założenia specyfikacji [R] — właściciel: Osoba 2 (Jakub)
 
-Prezentacja oferty (pkt 2.1) musi zawierać listę wymagań, a Osoby 3 i 5 potrzebują symboli wymagań. Żeby nikt nie czekał, poniżej jest **robocza lista** wyprowadzona z SWZ i wywiadu.
-**Jakub ma pełne prawo ją zmienić.** Po zmianie (dodanie, usunięcie, przenumerowanie) aktualizujemy ten plik i to jest wersja obowiązująca dla wszystkich. Prośba: **zamrozić symbole i nazwy jak najszybciej.** Szczegółowe tabele (dane wejściowe, wyjściowe itd.) mogą powstać później.
+Symbole i nazwy wymagań są **zamrożone** i obowiązują jako baza dla oferty (pkt 2.1), specyfikacji wymagań (pkt 2.2), projektu/procesów (pkt 2.3–2.6, 3.2) oraz testów (pkt 5.1–5.2).
 
 ### 6.1 Wymagania funkcjonalne
 
@@ -97,7 +96,7 @@ Prezentacja oferty (pkt 2.1) musi zawierać listę wymagań, a Osoby 3 i 5 potrz
 | WF-21 | Generowanie raportów okresowych i tematycznych (PDF, CSV, XLSX) | SWZ 5d, WF SWZ 4 |
 | WF-22 | Rejestrowanie aktywności użytkowników | SWZ 4d, wywiad |
 | WF-23 | Przegląd logów aktywności | SWZ 6b |
-| WF-24 | Interfejs integracji z systemami analitycznymi i modelami AI | SWZ 1.3.1 pkt 4, WF SWZ 5 |
+| WF-24 | Interfejs integracji z systemami analitycznymi i AI | SWZ 1.3.1 pkt 4, WF SWZ 5 |
 
 ### 6.2 Wymagania pozafunkcjonalne
 
@@ -113,29 +112,28 @@ Prezentacja oferty (pkt 2.1) musi zawierać listę wymagań, a Osoby 3 i 5 potrz
 | WPF-08 | Szyfrowanie danych | SWZ 1.3.4 2b |
 | WPF-09 | Logowanie zdarzeń bezpieczeństwa | SWZ 1.3.4 2d |
 | WPF-10 | Zgodność z RODO | SWZ 1.3.4 2a |
-| WPF-11 | Ochrona przed wyciekiem danych, w tym przez czynnik ludzki | SWZ 1.3.4 2e, wywiad |
+| WPF-11 | Ochrona przed wyciekiem, w tym przez czynnik ludzki | SWZ 1.3.4 2e, wywiad |
 | WPF-12 | Rozszerzalność (role, słowniki, integracja AI) | wywiad, SWZ 1.3.3 5 |
-| WPF-13 | Jakość: testy jednostkowe ≥ 70% pokrycia, integracyjne, systemowe, akceptacyjne | SWZ 1.3.4 4 |
-| WPF-14 | Dokumentacja (7 rodzajów wg SWZ 1.3.8) | SWZ 1.3.8 |
-| WPF-15 | Gwarancja min. 24 mies., SLA, serwis bez ograniczeń czasowych | SWZ 1.3.9 |
+| WPF-13 | Jakość: testy (≥ 70% pokrycia), testy akceptacyjne | SWZ 1.3.4 4 |
+| WPF-14 | Dokumentacja wg SWZ 1.3.8 | SWZ 1.3.8 |
+| WPF-15 | Gwarancja ≥ 24 mies., SLA, serwis | SWZ 1.3.9 |
 
-### 6.3 Założenia interpretacyjne [P]
+### 6.3 Założenia interpretacyjne [R]
 
-| Nr | Założenie | Decyduje |
+| Nr | Decyzja / założenie | Status |
 |---|---|---|
-| Z-01 | Słowniki klasyfikacji i interpretacji rozszerza **Operator** („zarządza danymi”). Administrator Systemu odpada, bo zajmuje się wyłącznie użytkownikami. | Osoba 2 |
-| Z-02 | E-maile do wnioskujących wysyła **wewnętrzny serwer poczty** (sieć bez internetu), więc wnioskujący podaje adres w domenie wewnętrznej. | Osoba 1 / 3 |
-| Z-03 | Analiza **dziedziczy klauzulę poufności** swojej obserwacji (nie ma osobnej klauzuli). | Osoba 4 |
-| Z-04 | Fotografia obserwatora też jest przechowywana w bazie. | Osoba 4 |
-| Z-05 | Administrator Systemu nie ma dostępu do treści obserwacji. | Osoba 2 |
+| Z-01 | Słowniki klasyfikacji i interpretacji rozszerza **Operator** (w ramach zarządzania danymi); Administrator Systemu zajmuje się wyłącznie użytkownikami. | Rozstrzygnięte (Osoba 2) |
+| Z-02 | E-maile do wnioskujących wysyła **wewnętrzny serwer poczty** (sieć bez internetu), więc wnioskujący podaje adres w domenie wewnętrznej. | Ustalenie zespołu |
+| Z-03 | Analiza **dziedziczy klauzulę poufności** swojej obserwacji (nie ma osobnej klauzuli). | Do potwierdzenia z Osobą 4 |
+| Z-04 | Fotografia obserwatora też jest przechowywana w bazie. | Do potwierdzenia z Osobą 4 |
+| Z-05 | **Administrator Systemu** nie ma dostępu do treści obserwacji ani analiz (obsługuje wyłącznie konta, role, poziomy uprawnień i logi). | Rozstrzygnięte (Osoba 2) |
 
-### 6.4 Pytania otwarte [?]
+### 6.4 Rozstrzygnięcie pytań otwartych [R]
 
-| Nr | Pytanie | Decyduje |
+| Nr | Decyzja | Status |
 |---|---|---|
-| Q-01 | „Typ zjawiska” (wymagany przy rejestracji, SWZ 1.3.3 pkt 2) to coś innego niż „klasyfikacja” analityka? Proponuję: typ zjawiska to wstępny opis operatora (np. światło, obiekt, dźwięk), czyli osobny słownik `typ_zjawiska_slownik`. | Osoba 2 + 4 |
-| Q-02 | „Źródło” obserwacji (tekst, nagranie, fotografia, rysunek, media społecznościowe, ankieter): słownik czy pole tekstowe? | Osoba 4 |
-
+| Q-01 | Rozdzielamy **typ zjawiska** od **klasyfikacji**: *typ zjawiska* (wymagany przy rejestracji obserwacji) to wstępna kategoria podawana przez Operatora na podstawie relacji/źródła (np. *światło, obiekt, dźwięk, ślad*), natomiast *klasyfikacja* (np. *nocne światła, kule świetlne, ciemne cygara, błyszczące dyski*) oraz *interpretacja* (np. *samolot, balon, bolid, dron, piorun kulisty, UAP*) to wynik analizy wykonywanej przez Analityka (lub Operatora z uprawnieniami analityka). Szczegółową strukturę słownika `typ_zjawiska_slownik` / pola w tabeli potwierdza Osoba 4. | Rozstrzygnięte (Osoba 2, uzgodnić z Osobą 4) |
+| Q-02 | **Źródło** obserwacji — decyzja należy do Osoby 4 (słownik lub pole tekstowe). | Otwarte (Osoba 4) |
 ---
 
 ## 7. Konwencje formalne [R] (z dokumentu *Opracowanie zadań – instrukcja v.6.4*)
