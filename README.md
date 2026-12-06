@@ -32,7 +32,7 @@ Legenda: ⬜ nie rozpoczęte · 🟡 w toku · 👀 w PR do przeglądu · ✅ za
 | 2.1 | Oferta: lista wymagań WF/WPF | 1 | 🟡 wersja robocza | ostateczna lista od Osoby 2 |
 | 2.1 | Oferta: architektura + sprzęt | 1 | 🟡 decyzje podjęte | szczegółowa pojemność macierzy (po szacowaniu) |
 | 2.1 | Oferta: RDBMS + szacowanie rozmiaru | 1 | 🟡 RDBMS wybrany, obliczenia ⬜ | lista atrybutów encji (Osoba 4) do spójności założeń |
-| 2.2 | Specyfikacja wymagań | 2 | 🟡 | — (może zaczynać od razu) |
+| 2.2 | Specyfikacja wymagań | 2 | 👀 | — (może zaczynać od razu) |
 | 2.3 | Prototyp formatki | 3 | ⬜ | — |
 | 2.4 | Algorytm wniosku o dostęp | 3 | ⬜ | — |
 | 2.5 | Model logiczny (encje) | 4 | ⬜ | słownik z pkt 0 |
