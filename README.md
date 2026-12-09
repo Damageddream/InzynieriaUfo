@@ -11,7 +11,7 @@ Repozytorium to nasze miejsce pracy. Do oddania na platformę składamy z niego 
 
 | Osoba | Kto | GitHub | Punkty instrukcji | Max pkt |
 |---|---|---|---|---|
-| 1 | *(uzupełnić)* — kierownik, oferta, scalenie sprawozdania | @Bsheskee | 2.1 Przygotowanie oferty + strona tytułowa, scalenie `PROJEKT.PDF`, paczka | 21 |
+| 1 | Bartłomiej Białobrzewski — kierownik, oferta, scalenie sprawozdania | @Bsheskee | 2.1 Przygotowanie oferty + strona tytułowa, scalenie `PROJEKT.PDF`, paczka | 21 |
 | 2 | Jakub Matelski — analityk wymagań | @JakubMatelski | 2.2 Specyfikacja wymagań | 20 |
 | 3 | Marcin Grabowski — UI i procesy | @Damageddream | 2.3 Prototyp UI, 2.4 Algorytm wniosku, 2.6 Hierarchia funkcji, 3.2 Zestawienie formatek | 17 |
 | 4 | Michał Wielgus — baza danych | @mw1213111232 | 2.5 Model logiczny, 3.1 ERD (`.mwb`), 4 Skrypt struktury | 23 |
@@ -30,8 +30,8 @@ Legenda: ⬜ nie rozpoczęte · 🟡 w toku · 👀 w PR do przeglądu · ✅ za
 | 0 | Wspólne ustalenia (słownik, role, konwencje) | wszyscy (koord. 1) | 👀 | akceptacja zespołu |
 | 2.1 | Oferta: realizacja punktów SWZ | 1 | 🟡 | — |
 | 2.1 | Oferta: lista wymagań WF/WPF | 1 | 🟡 wersja robocza | ostateczna lista od Osoby 2 |
-| 2.1 | Oferta: architektura + sprzęt | 1 | 🟡 decyzje podjęte | szczegółowa pojemność macierzy (po szacowaniu) |
-| 2.1 | Oferta: RDBMS + szacowanie rozmiaru | 1 | 🟡 RDBMS wybrany, obliczenia ⬜ | lista atrybutów encji (Osoba 4) do spójności założeń |
+| 2.1 | Oferta: architektura + sprzęt | 1 | 🟡 decyzje podjęte, pojemność policzona | akceptacja zespołu: NVMe w każdym węźle zamiast 1 macierzy |
+| 2.1 | Oferta: RDBMS + szacowanie rozmiaru | 1 | 🟡 obliczenia gotowe (`docs/2.1_szacowanie_rozmiaru_bazy.md`) | potwierdzenie średnich długości kolumn (Osoba 4) |
 | 2.2 | Specyfikacja wymagań | 2 | 👀 | — (może zaczynać od razu) |
 | 2.3 | Prototyp formatki | 3 | ⬜ | — |
 | 2.4 | Algorytm wniosku o dostęp | 3 | ⬜ | — |
