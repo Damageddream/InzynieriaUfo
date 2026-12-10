@@ -133,7 +133,8 @@ Symbole i nazwy wymagań są **zamrożone** i obowiązują jako baza dla oferty 
 | Nr | Decyzja | Status |
 |---|---|---|
 | Q-01 | Rozdzielamy **typ zjawiska** od **klasyfikacji**: *typ zjawiska* (wymagany przy rejestracji obserwacji) to wstępna kategoria podawana przez Operatora na podstawie relacji/źródła (np. *światło, obiekt, dźwięk, ślad*), natomiast *klasyfikacja* (np. *nocne światła, kule świetlne, ciemne cygara, błyszczące dyski*) oraz *interpretacja* (np. *samolot, balon, bolid, dron, piorun kulisty, UAP*) to wynik analizy wykonywanej przez Analityka (lub Operatora z uprawnieniami analityka). Szczegółową strukturę słownika `typ_zjawiska_slownik` / pola w tabeli potwierdza Osoba 4. | Rozstrzygnięte (Osoba 2, uzgodnić z Osobą 4) |
-| Q-02 | **Źródło** obserwacji — decyzja należy do Osoby 4 (słownik lub pole tekstowe). | Otwarte (Osoba 4) |
+| Q-02 | Operator wybiera źródło ze słownika. Kompletna obserwacja wymaga źródła (SWZ 1.3.3). Przy braku źródła można zachować zgłoszenie ze znacznikiem niekompletności (WF-09, WF-13). | Zgodne z projektem bazy Osoby 4 (`zrodlo_slownik`) |
+| Q-03 | Przy rozpatrywaniu wniosku Administrator zatwierdza wnioskowaną rolę i może przyznać inny poziom dostępu z uzasadnieniem (wywiad, WF-03). Zmianę roli istniejącego konta opisuje WF-05. | Ujednolicone w specyfikacji i algorytmie |
 ---
 
 ## 7. Konwencje formalne [R] (z dokumentu *Opracowanie zadań – instrukcja v.6.4*)
