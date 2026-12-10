@@ -1,4 +1,6 @@
 -- MySQL Workbench Forward Engineering
+-- baza_struktura.sql, wersja 1.0, 2026-12-10
+-- Białobrzewski Bartłomiej (nr indeksu), Matelski Jakub (nr indeksu), Grabowski Marcin (nr indeksu), Wielgus Michał (nr indeksu), Gołąbek Rafał (nr indeksu), rok akademicki 2026/2027, wydział: ..., grupa: ..., semestr zimowy
 
 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0;
 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0;
