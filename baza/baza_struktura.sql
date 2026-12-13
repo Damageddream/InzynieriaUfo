@@ -1,4 +1,3 @@
--- MySQL Workbench Forward Engineering
 -- baza_struktura.sql, wersja 1.0, 2026-12-10
 -- Białobrzewski Bartłomiej (nr indeksu), Matelski Jakub (nr indeksu), Grabowski Marcin (nr indeksu), Wielgus Michał (nr indeksu), Gołąbek Rafał (nr indeksu), rok akademicki 2026/2027, wydział: ..., grupa: ..., semestr zimowy
 
